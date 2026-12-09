@@ -23,7 +23,7 @@ export function HeroSection() {
     { label: "G-MEET", icon: Play, bg: "from-emerald-600 to-teal-800", href: "https://meet.google.com/nhx-mfzc-fsi" },
     { label: "BCA MEETING", icon: Sparkles, bg: "from-blue-700 to-indigo-800", href: "https://meet.google.com/mwk-zhcq-fts" },
     { label: "HCI MEETING", icon: BellIcon, bg: "from-purple-700 to-violet-900", href: "https://meet.google.com/azx-brjh-ccv" },
-    { label: "COACH NARESH DESK", icon: Phone, bg: "from-amber-700 to-amber-900", href: "https://meet.google.com/aoq-xcnz-mwx" },
+    { label: "COACH NARESH", icon: Phone, bg: "from-amber-700 to-amber-900", href: "https://meet.google.com/aoq-xcnz-mwx" },
   ];
 
   useEffect(() => {
@@ -95,7 +95,7 @@ export function HeroSection() {
                 </Link>
               </Button>
               <Button asChild size="lg" className="w-full bg-slate-950 hover:bg-slate-900 text-white font-black px-8 h-15 rounded-full text-xs sm:text-sm shadow-2xl shadow-slate-950/20 transition-all hover:scale-105 active:scale-95 border-2 border-emerald-500/40 justify-center uppercase tracking-wider">
-                <Link href="https://app.chesslang.com" target="_blank" className="flex items-center justify-center text-center">
+                <Link href="https://tcsonline.telanganachessschool.com" target="_blank" className="flex items-center justify-center text-center">
                   <Users className="w-5 h-5 mr-2 shrink-0 text-emerald-400" />
                   <span>ONLINE CLASSROOM</span>
                   <ArrowUpRight className="w-4 h-4 ml-1 text-emerald-400" />
